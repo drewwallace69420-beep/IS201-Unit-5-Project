@@ -1,0 +1,78 @@
+body {
+    background-color: #edf3ee;
+    color: #20352a;
+    font-family: Arial, sans-serif;
+    max-width: 960px;
+    margin: 32px auto;
+    padding: 0 20px;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+    border-radius: 12px;
+}
+
+.page-header {
+    background-color: #25483a;
+    color: white;
+    padding: 16px 24px;
+    border-radius: 12px;
+}
+
+.page-header a {
+    color: #e9fff2;
+}
+
+.lake-photo {
+    margin: 20px 0;
+}
+
+.lake-photo img {
+    width: 100%;
+}
+
+.gear-panel {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-start;
+    gap: 24px;
+    padding: 24px;
+    background-color: white;
+    border-radius: 12px;
+}
+
+.gear-text {
+    flex: 1 1 220px;
+}
+
+.media-panel {
+    margin-top: 20px;
+    padding: 24px;
+    background-color: white;
+    border-radius: 12px;
+}
+
+.media-panel h2 {
+    margin-top: 0;
+}
+
+.video-embed {
+    display: block;
+    width: 100%;
+    min-height: 200px;
+    aspect-ratio: 16 / 9;
+    border: 0;
+    border-radius: 12px;
+}
+
+.tableau-scroll {
+    overflow-x: auto;
+}
+
+@media (min-width: 1200px) {
+    .tableau-panel {
+        margin-inline: -94px;
+    }
+}

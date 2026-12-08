@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Backpacking Setup</title>
+    <link rel="stylesheet" href="scratch.css">
+</head>
+<body>
+    <div class="page-header">
+        <h1>My Backpacking Setup</h1>
+        <a href="index.html">Back to résumé</a>
+        <p><a href="#gear">Jump to my gear list</a></p>
+        <p><a href="pack-planner.html">Open the pack weight planner</a></p>
+    </div>
+
+    <div class="lake-photo">
+        <img src="images/lake-view.jpg"
+             alt="A lake below a rocky mountain ridgeline"
+             width="600">
+    </div>
+
+    <div class="gear-panel">
+        <div class="gear-text">
+            <h2 id="gear">My Gear List</h2>
+            <ol>
+                <li>
+                    Backpacks
+                    <ul>
+                        <li>REI Flash 22</li>
+                        <li>Durston Kakwa 55</li>
+                    </ul>
+                </li>
+                <li>
+                    Shelter
+                    <ul>
+                        <li>X-Mid 2 tent</li>
+                        <li>Tent stakes</li>
+                    </ul>
+                </li>
+                <li>
+                    Sleep system
+                    <ul>
+                        <li>Near Zero sleeping pad</li>
+                        <li>Outdoor Vitals 30° quilt</li>
+                    </ul>
+                </li>
+                <li>
+                    Cooking and water
+                    <ul>
+                        <li>Stove, pot, and fuel</li>
+                        <li>Water filter</li>
+                    </ul>
+                </li>
+                <li>
+                    Trail gear
+                    <ul>
+                        <li>Nitecore NU25 headlamp</li>
+                        <li>Zpacks trekking poles</li>
+                        <li>Rain jacket</li>
+                    </ul>
+                </li>
+            </ol>
+        </div>
+
+        <img src="images/tent-view.jpg"
+             alt="Two tents at a snowy lakeside campsite"
+             width="300">
+    </div>
+
+    <section class="media-panel" aria-labelledby="video-title">
+        <h2 id="video-title">How to Pack a Backpack</h2>
+        <iframe class="video-embed"
+                src="https://www.youtube-nocookie.com/embed/jBDido6uX9k?rel=0"
+                title="How to Pack a Backpack by REI"
+                loading="lazy"
+                referrerpolicy="strict-origin-when-cross-origin"
+                allowfullscreen></iframe>
+        <p><a href="https://www.youtube.com/watch?v=jBDido6uX9k">Watch on YouTube</a></p>
+    </section>
+
+    <section class="media-panel tableau-panel" aria-labelledby="tableau-title">
+        <h2 id="tableau-title">U.S. National Park Visits</h2>
+        <p>Move the year slider to explore park visits from 1904 to 2017.</p>
+        <div class="tableau-scroll">
+            <tableau-viz src="https://public.tableau.com/views/USNationalParksVisitationTrends/Dashboard"
+                         width="1100" height="1027" toolbar="bottom" hide-tabs>
+            </tableau-viz>
+        </div>
+        <p><a href="https://public.tableau.com/app/profile/kinsey.n.miller/viz/USNationalParksVisitationTrends/Dashboard">Open Kinsey Miller’s dashboard on Tableau Public</a></p>
+    </section>
+
+    <script type="module" src="https://public.tableau.com/javascripts/api/tableau.embedding.3.latest.min.js"></script>
+</body>
+</html>
